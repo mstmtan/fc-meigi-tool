@@ -1,0 +1,9 @@
+{
+  "name": "FC名義管理",
+  "short_name": "FC名義",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#2563eb",
+  "description": "STARTO ENTERTAINMENT系ファンクラブの名義管理ツール"
+}
